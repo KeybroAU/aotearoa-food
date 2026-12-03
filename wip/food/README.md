@@ -6,7 +6,7 @@ A test copy of every New Zealand food and drink item, for trying real brand labe
 
 To try a label, put an image in `labels/` named after the item's key, such as `labels/lp.png` or `labels/marmite.jpg`, and run the script again. The image is cropped to the shape below and fitted onto every front of the pack, over the generated artwork. A flat, straight-on scan or photo of the label works best. `preview.png` shows the live texture next to the WIP one for every item that has a label.
 
-Use artwork you have the right to use. `labels/`, `textures/` and `preview.png` are ignored by git, so brand images stay out of the public repo and the source zip. A finished label moves into the live mod by copying `textures/<key>.png` over `AotearoaFood/data/food/<key>.png`, but only if the artwork may be published on the Workshop.
+Use artwork you have the right to use. The images in `labels/` are committed. `textures/` and `preview.png` are ignored by git. A finished label moves into the live mod by copying `textures/<key>.png` over `AotearoaFood/data/food/<key>.png`, but only if the artwork may be published on the Workshop.
 
 Tins whose UV layout isn't published (the Whittaker's bars and the honey jar) repeat the label over the whole texture, as the live ones do.
 

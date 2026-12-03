@@ -9,9 +9,8 @@ with an admin tool to look at them in game. The live mod, its loot and its relea
 
 Put a label image in wip/food/labels/ named after the item's key (for example labels/lp.png or
 labels/marmite.jpg) and it is fitted onto every front of that pack, over the generated artwork.
-Use artwork you have the right to use. labels/, textures/ and the preview are ignored by git so
-brand images stay out of this public repo and out of the source zip; README.md lists each item's
-key and the shape its label should be.
+Use artwork you have the right to use. The images in labels/ are committed. textures/ and the
+preview are ignored by git. README.md lists each item's key and the shape its label should be.
 
 It writes:
   wip/food/textures/<key>.png        each texture: the generated artwork, with your label on it if there is one
@@ -266,8 +265,8 @@ def readme_text() -> str:
         "every front of the pack, over the generated artwork. A flat, straight-on scan or photo of the label works "
         "best. `preview.png` shows the live texture next to the WIP one for every item that has a label.",
         "",
-        "Use artwork you have the right to use. `labels/`, `textures/` and `preview.png` are ignored by git, so "
-        "brand images stay out of the public repo and the source zip. A finished label moves into the live mod by "
+        "Use artwork you have the right to use. The images in `labels/` are committed. `textures/` and "
+        "`preview.png` are ignored by git. A finished label moves into the live mod by "
         "copying `textures/<key>.png` over `AotearoaFood/data/food/<key>.png`, but only if the artwork may be published on the "
         "Workshop.",
         "",

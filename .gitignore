@@ -1,7 +1,5 @@
 __pycache__/
 *.paa
-wip/food/labels/*
-!wip/food/labels/.gitkeep
 wip/food/textures/
 wip/food/preview.png
 wip/food/*.paa
