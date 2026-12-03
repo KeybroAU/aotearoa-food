@@ -1,0 +1,70 @@
+[h1]Keybros Kiwi Kai[/h1]
+New Zealand food and drink for DayZ. Familiar tins, chip bags and cans, using the vanilla food and drink items, so they feed you the same way and fit a normal server.
+
+Designed by Keybro. [url=https://keybrogaming.com]Keybrogaming.com[/url]
+
+[h1]In the mod[/h1]
+[b]Drink[/b]
+[*] L&P
+[*] Fresh Up Apple
+[*] Lift Plus
+[*] Foxton Fizz Creaming Soda
+
+[b]Snacks[/b]
+[*] Bluebird Ready Salted
+[*] Bluebird Salt & Vinegar
+[*] Bluebird Chicken
+[*] Munchos Tomato
+[*] Shrewsbury cookies
+[*] Salted Crackers
+
+[b]Staples[/b]
+[*] Rice Risotto. Cook it in a pot with water.
+[*] Anchor Milk Powder. Mix it with water.
+[*] Mānuka Honey
+
+[b]Tins[/b]
+[*] Sealord Tuna
+[*] Pams Sardines
+[*] Hellers Bacon
+[*] Whiskers
+
+Opening a tin keeps its label.
+
+[h1]Install[/h1]
+Subscribe, then enable [b]Keybros Kiwi Kai[/b] in the DayZ launcher. No other mod is required.
+
+[h1]Server[/h1]
+Load the mod on the server as well as the client. The classes do not replace the vanilla items, so add them to the economy if you want them to spawn.
+
+Copy [b]ce/types.xml[/b] from the mod into your mission, for example [b]mpmissions/dayzOffline.chernarusplus/keybroskai_ce/types.xml[/b], and add this inside [b]<economycore>[/b] in [b]cfgeconomycore.xml[/b]:
+
+[code]
+<ce folder="keybroskai_ce">
+    <file name="types.xml" type="types" />
+</ce>
+[/code]
+
+[h1]Class names[/h1]
+[code]
+Keybro_SodaCan_LnP
+Keybro_SodaCan_FreshUpApple
+Keybro_SodaCan_LiftPlus
+Keybro_SodaCan_FoxtonCreamingSoda
+Keybro_Chips_BluebirdReadySalted
+Keybro_Chips_BluebirdSaltVinegar
+Keybro_Chips_BluebirdChicken
+Keybro_Chips_MunchosTomato
+Keybro_Crackers_Shrewsbury
+Keybro_Crackers_SaltedThins
+Keybro_Rice_Risotto
+Keybro_PowderedMilk_Anchor
+Keybro_Honey_Manuka
+Keybro_Can_SealordTuna
+Keybro_Can_PamsSardines
+Keybro_Can_HellersBacon
+Keybro_Can_Whiskers
+[/code]
+
+[h1]Notes[/h1]
+The food uses the vanilla models. Stats, portions and cooking are the vanilla ones. This mod does not include the Aotearoa terrain.
