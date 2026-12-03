@@ -1,5 +1,5 @@
 // KeybrosKiwiKai. Textures are in data\, so the path is KeybrosKiwiKai\data\<file>.paa.
-// Each class keeps the selection it inherits.
+// Soda cans, chip bags and the cracker pack use the vanilla selection camoGround.
 
 class CfgPatches
 {
@@ -33,6 +33,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Cola";
 		descriptionShort = "A can of cola.";
+		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_cola_co.paa"};
 	};
 	class Keybro_SodaCan_LiftPlus: SodaCan_Kvass
@@ -40,6 +41,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Lift Plus";
 		descriptionShort = "Sharp citrus energy drink.";
+		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\sodacan_liftplus_co.paa"};
 	};
 	class Keybro_Chips_BluebirdReadySalted: Chips
@@ -47,6 +49,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Bluebird Ready Salted Chips";
 		descriptionShort = "Original Kiwi ready salted potato chips.";
+		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_salted_co.paa"};
 	};
 	class Keybro_Chips_BluebirdSaltVinegar: Chips
@@ -54,6 +57,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Bluebird Salt & Vinegar Chips";
 		descriptionShort = "Tangy salt and vinegar potato chips.";
+		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_vinegar_co.paa"};
 	};
 	class Keybro_Chips_BluebirdChicken: Chips
@@ -61,6 +65,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Bluebird Chicken Chips";
 		descriptionShort = "Roast chicken flavoured potato chips.";
+		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_chicken_co.paa"};
 	};
 	class Keybro_Chips_MunchosTomato: Chips
@@ -68,6 +73,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Munchos Tomato";
 		descriptionShort = "Munchos tomato flavoured potato crisps.";
+		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_munchos_tomato_co.paa"};
 	};
 	class Keybro_Crackers_Shrewsbury: Crackers
@@ -75,6 +81,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Shrewsbury Crackers";
 		descriptionShort = "A packet of Shrewsbury biscuits.";
+		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_shrewsbury_co.paa"};
 	};
 };
