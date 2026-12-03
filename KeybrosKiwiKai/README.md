@@ -21,7 +21,7 @@ In a Command Prompt, with `<DayZ Tools>` replaced by the Steam folder `steamapps
 
 Copy `mod.cpp` to `@KeybrosKiwiKai\mod.cpp`. It stays beside `addons`, not inside the PBO.
 
-The include list packs `config.cpp`, `$PBOPREFIX$` and the `.paa` files. The `.png` files, `types.xml` and this README stay out.
+The include list packs `config.cpp`, `$PBOPREFIX$` and the `.paa` files in `data\`. The `.png` files, `types.xml` and this README stay out. The texture lines in `config.cpp` include `data\`. A path of `KeybrosKiwiKai\crackers_shrewsbury_co.paa` is the old config, and the can, chips and crackers spawn with no texture.
 
 ## Sign
 
