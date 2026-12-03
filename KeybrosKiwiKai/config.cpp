@@ -69,7 +69,7 @@ class CfgVehicles
 	class Keybro_Crackers_Shrewsbury: Crackers
 	{
 		scope = 2;
-		displayName = "Shrewsbury Crackers";
+		displayName = "Shrewsbury cookies";
 		descriptionShort = "A packet of Shrewsbury biscuits.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_shrewsbury_co.paa"};
