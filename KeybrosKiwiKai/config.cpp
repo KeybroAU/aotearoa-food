@@ -40,7 +40,7 @@ class CfgVehicles
 		displayName = "Bluebird Ready Salted Chips";
 		descriptionShort = "Original Kiwi ready salted potato chips.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_salted_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips__bluebird_salted_co.paa"};
 	};
 	class Keybro_Chips_BluebirdSaltVinegar: Chips
 	{
@@ -64,7 +64,7 @@ class CfgVehicles
 		displayName = "Munchos Tomato";
 		descriptionShort = "Munchos tomato flavoured potato crisps.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_munchos_tomato_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_munchos__tomato_co.paa"};
 	};
 	class Keybro_Crackers_Shrewsbury: Crackers
 	{

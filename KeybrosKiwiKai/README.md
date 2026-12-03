@@ -5,10 +5,10 @@ Lift Plus, the three Bluebird chip bags, Munchos and Shrewsburys. The `.paa` fil
 | File in `data\` | Class | Vanilla item |
 |---|---|---|
 | `sodacan_liftplus_co.paa` | `Keybro_SodaCan_LiftPlus` | `SodaCan_Kvass` |
-| `chips_bluebird_salted_co.paa` | `Keybro_Chips_BluebirdReadySalted` | `Chips` |
+| `chips__bluebird_salted_co.paa` | `Keybro_Chips_BluebirdReadySalted` | `Chips` |
 | `chips_bluebird_vinegar_co.paa` | `Keybro_Chips_BluebirdSaltVinegar` | `Chips` |
 | `chips_bluebird_chicken_co.paa` | `Keybro_Chips_BluebirdChicken` | `Chips` |
-| `chips_munchos_tomato_co.paa` | `Keybro_Chips_MunchosTomato` | `Chips` |
+| `chips_munchos__tomato_co.paa` | `Keybro_Chips_MunchosTomato` | `Chips` |
 | `crackers_shrewsbury_co.paa` | `Keybro_Crackers_Shrewsbury` | `Crackers` |
 
 ## Pack
