@@ -1,4 +1,4 @@
-// KeybrosKiwiKai. Textures are in data\, so the path is KeybrosKiwiKai\data\<file>.paa.
+// KeybrosKiwiKai. The .paa files live in data\. The .png files beside this config are not packed.
 // Soda cans, chip bags and the cracker pack use the vanilla selection camoGround.
 
 class CfgPatches
@@ -7,7 +7,6 @@ class CfgPatches
 	{
 		units[] =
 		{
-			"Keybro_SodaCan_Cola",
 			"Keybro_SodaCan_LiftPlus",
 			"Keybro_Chips_BluebirdReadySalted",
 			"Keybro_Chips_BluebirdSaltVinegar",
@@ -23,19 +22,10 @@ class CfgPatches
 
 class CfgVehicles
 {
-	class SodaCan_Cola;
 	class SodaCan_Kvass;
 	class Chips;
 	class Crackers;
 
-	class Keybro_SodaCan_Cola: SodaCan_Cola
-	{
-		scope = 2;
-		displayName = "Cola";
-		descriptionShort = "A can of cola.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_cola_co.paa"};
-	};
 	class Keybro_SodaCan_LiftPlus: SodaCan_Kvass
 	{
 		scope = 2;

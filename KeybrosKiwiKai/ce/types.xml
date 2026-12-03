@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <!--
-    Loot for the KeybrosKiwiKai classes: Cola, Lift Plus, the Bluebird chip bags,
+    Loot for the KeybrosKiwiKai classes: Lift Plus, the Bluebird chip bags,
     Munchos and Shrewsburys. Counts match the same classes in the Aotearoa mission economy.
 
     This file is not packed into the PBO. Copy the ce folder into the mission, for example
@@ -12,25 +12,6 @@
     </ce>
 -->
 <types>
-    <type name="Keybro_SodaCan_Cola">
-        <nominal>20</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>16</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="food" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <usage name="Industrial" />
-        <usage name="School" />
-        <usage name="Office" />
-        <value name="Tier1" />
-        <value name="Tier2" />
-        <value name="Tier3" />
-    </type>
     <type name="Keybro_SodaCan_LiftPlus">
         <nominal>20</nominal>
         <lifetime>14400</lifetime>
