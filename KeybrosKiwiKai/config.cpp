@@ -1,7 +1,6 @@
 // KeybrosKiwiKai. Textures sit next to this file, so the path is KeybrosKiwiKai\<file>.paa.
-// Only rice, milk powder, honey and the water bottle use the "zbytek" selection. A can, bag or box
-// keeps the selection it inherits. A class with no file in the folder does not set a texture, so it
-// keeps the vanilla label instead of a missing one.
+// Honey is the one item here that uses the "zbytek" selection. A can, bag or box keeps the selection
+// it inherits. A class with no file in the folder does not set a texture, so it keeps the vanilla label.
 
 class CfgPatches
 {
@@ -247,14 +246,12 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Rice Risotto";
 		descriptionShort = "A packet of savoury rice risotto.";
-		hiddenSelections[] = {"zbytek"};
 	};
 	class Keybro_PowderedMilk_Anchor: PowderedMilk
 	{
 		scope = 2;
 		displayName = "Anchor Milk Powder";
 		descriptionShort = "Whole milk powder.";
-		hiddenSelections[] = {"zbytek"};
 	};
 	class Keybro_Honey_AirborneManuka: Honey
 	{
