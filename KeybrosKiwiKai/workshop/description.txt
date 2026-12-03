@@ -68,3 +68,6 @@ Keybro_Can_Whiskers
 
 [h1]Notes[/h1]
 The food uses the vanilla models. Stats, portions and cooking are the vanilla ones. This mod does not include the Aotearoa terrain.
+
+[h1]Permissions[/h1]
+This mod may not be repacked or used without permission.
