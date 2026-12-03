@@ -6,7 +6,10 @@ class CfgPatches
 {
 	class Aotearoa_Food
 	{
-		units[] = {};
+		units[] =
+		{
+#include "config\units.hpp"
+		};
 		weapons[] = {};
 		requiredVersion = 0.1;
 		requiredAddons[] = {"DZ_Data", "DZ_Scripts", "DZ_Gear_Food", "DZ_Gear_Drinks", "aotearoa"};

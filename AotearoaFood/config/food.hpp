@@ -35,14 +35,14 @@ class WaterBottle;
 class Zagorky;
 class ZagorkyChocolate;
 class ZagorkyPeanuts;
-class Aotearoa_SodaCan_LP: SodaCan_Cola
+class Keybro_SodaCan_LnP: SodaCan_Cola
 {
 	scope = 2;
 	displayName = "L&P";
 	descriptionShort = "Lemon & Paeroa. A 355 ml can. Sweet, lemony and made in Paeroa since 1907.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\lp_co.paa"};
 };
-class Aotearoa_LP_Bottle: SodaCan_Cola
+class Keybro_Bottle_LnP_15L: SodaCan_Cola
 {
 	scope = 2;
 	displayName = "L&P 1.5 L";
@@ -53,28 +53,28 @@ class Aotearoa_LP_Bottle: SodaCan_Cola
 	itemSize[] = {2, 3};
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\lp_bottle_co.paa"};
 };
-class Aotearoa_SodaCan_FreshUp: SodaCan_Fronta
+class Keybro_SodaCan_FreshUpApple: SodaCan_Fronta
 {
 	scope = 2;
 	displayName = "Fresh Up Apple";
 	descriptionShort = "A 355 ml can. Sparkling apple juice drink.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\freshup_co.paa"};
 };
-class Aotearoa_SodaCan_FoxtonCream: SodaCan_Spite
+class Keybro_SodaCan_FoxtonCreamingSoda: SodaCan_Spite
 {
 	scope = 2;
 	displayName = "Foxton Fizz Creaming Soda";
 	descriptionShort = "A 355 ml can. Creaming soda from Foxton.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\foxton_cream_co.paa"};
 };
-class Aotearoa_SodaCan_FoxtonRaspberry: SodaCan_Pipsi
+class Keybro_SodaCan_FoxtonRaspberry: SodaCan_Pipsi
 {
 	scope = 2;
 	displayName = "Foxton Fizz Raspberry";
 	descriptionShort = "A 355 ml can. Raspberry soda from Foxton.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\foxton_rasp_co.paa"};
 };
-class Aotearoa_SodaCan_V: SodaCan_Cola
+class Keybro_SodaCan_VEnergy: SodaCan_Cola
 {
 	scope = 2;
 	displayName = "V Energy";
@@ -84,70 +84,70 @@ class Aotearoa_SodaCan_V: SodaCan_Cola
 	weight = 30;
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\v_energy_co.paa"};
 };
-class Aotearoa_SodaCan_LiftPlus: SodaCan_Kvass
+class Keybro_SodaCan_LiftPlus: SodaCan_Kvass
 {
 	scope = 2;
 	displayName = "Lift Plus";
 	descriptionShort = "A 355 ml can. Lemon energy drink with guarana.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\liftplus_co.paa"};
 };
-class Aotearoa_Chips_BluebirdReadySalted: Chips
+class Keybro_Chips_BluebirdReadySalted: Chips
 {
 	scope = 2;
 	displayName = "Bluebird Ready Salted";
 	descriptionShort = "Bluebird Originals ready salted potato chips.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\bluebird_salted_co.paa"};
 };
-class Aotearoa_Chips_BluebirdSaltVinegar: Chips
+class Keybro_Chips_BluebirdSaltVinegar: Chips
 {
 	scope = 2;
 	displayName = "Bluebird Salt & Vinegar";
 	descriptionShort = "Bluebird Originals salt and vinegar potato chips.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\bluebird_vinegar_co.paa"};
 };
-class Aotearoa_Chips_BluebirdChicken: Chips
+class Keybro_Chips_BluebirdChicken: Chips
 {
 	scope = 2;
 	displayName = "Bluebird Chicken";
 	descriptionShort = "Bluebird Originals chicken flavoured potato chips.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\bluebird_chicken_co.paa"};
 };
-class Aotearoa_Chips_MunchosTomato: Chips
+class Keybro_Chips_MunchosTomato: Chips
 {
 	scope = 2;
 	displayName = "Munchos Tomato";
 	descriptionShort = "Munchos tomato flavoured potato crisps.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\munchos_co.paa"};
 };
-class Aotearoa_Biscuits_ToffeePops: Crackers
+class Keybro_Crackers_ToffeePops: Crackers
 {
 	scope = 2;
 	displayName = "Griffin's Toffee Pops";
 	descriptionShort = "Griffin's Toffee Pops: chocolate coated biscuits with a caramel centre.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\toffeepops_co.paa"};
 };
-class Aotearoa_Biscuits_Shrewsburys: Crackers
+class Keybro_Crackers_Shrewsbury: Crackers
 {
 	scope = 2;
 	displayName = "Griffin's Shrewsburys";
 	descriptionShort = "Griffin's Shrewsburys: shortbread biscuits with a raspberry jam centre.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\shrewsburys_co.paa"};
 };
-class Aotearoa_Biscuits_ChocolateThins: Crackers
+class Keybro_Crackers_ChocolateThins: Crackers
 {
 	scope = 2;
 	displayName = "Griffin's Chocolate Thins";
 	descriptionShort = "Griffin's Chocolate Thins: thin crisp chocolate biscuits.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\chocthins_co.paa"};
 };
-class Aotearoa_Lollies_PineappleLumps: Crackers
+class Keybro_Crackers_PineappleLumps: Crackers
 {
 	scope = 2;
 	displayName = "Pascall Pineapple Lumps";
 	descriptionShort = "Pascall Pineapple Lumps: chewy pineapple lollies coated in chocolate.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\pineapplelumps_co.paa"};
 };
-class Aotearoa_Whittakers_CreamyMilk: Zagorky
+class Keybro_Zagorky_WhittakersCreamyMilk: Zagorky
 {
 	scope = 2;
 	displayName = "Whittaker's Creamy Milk";
@@ -155,7 +155,7 @@ class Aotearoa_Whittakers_CreamyMilk: Zagorky
 	itemSize[] = {2, 1};
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\whittakers_milk_ca.paa"};
 };
-class Aotearoa_Whittakers_DarkGhana: ZagorkyChocolate
+class Keybro_Zagorky_WhittakersDarkGhana: ZagorkyChocolate
 {
 	scope = 2;
 	displayName = "Whittaker's Dark Ghana";
@@ -163,7 +163,7 @@ class Aotearoa_Whittakers_DarkGhana: ZagorkyChocolate
 	itemSize[] = {2, 1};
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\whittakers_dark_ca.paa"};
 };
-class Aotearoa_Whittakers_PeanutSlab: ZagorkyPeanuts
+class Keybro_Zagorky_WhittakersPeanutSlab: ZagorkyPeanuts
 {
 	scope = 2;
 	displayName = "Whittaker's Peanut Slab";
@@ -171,7 +171,7 @@ class Aotearoa_Whittakers_PeanutSlab: ZagorkyPeanuts
 	itemSize[] = {2, 1};
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\whittakers_peanut_ca.paa"};
 };
-class Aotearoa_RiceRisotto: Rice
+class Keybro_Rice_Risotto: Rice
 {
 	scope = 2;
 	hiddenSelections[] = {"zbytek"};
@@ -179,7 +179,7 @@ class Aotearoa_RiceRisotto: Rice
 	descriptionShort = "Arborio rice for a creamy risotto. Cook it in a pot with water.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\risotto_co.paa"};
 };
-class Aotearoa_Anchor_MilkPowder: PowderedMilk
+class Keybro_PowderedMilk_Anchor: PowderedMilk
 {
 	scope = 2;
 	hiddenSelections[] = {"zbytek"};
@@ -187,7 +187,7 @@ class Aotearoa_Anchor_MilkPowder: PowderedMilk
 	descriptionShort = "Anchor whole milk powder, from New Zealand dairy farms. Mix it with water.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\anchor_milk_co.paa"};
 };
-class Aotearoa_Airborne_Honey: Honey
+class Keybro_Honey_AirborneManuka: Honey
 {
 	scope = 2;
 	hiddenSelections[] = {"zbytek"};
@@ -195,140 +195,140 @@ class Aotearoa_Airborne_Honey: Honey
 	descriptionShort = "Airborne mānuka honey from the Canterbury plains.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\airborne_honey_co.paa"};
 };
-class Aotearoa_WeetBix: BoxCerealCrunchin
+class Keybro_Cereal_WeetBix: BoxCerealCrunchin
 {
 	scope = 2;
 	displayName = "Sanitarium Weet-Bix";
 	descriptionShort = "Sanitarium Weet-Bix whole grain wheat biscuits. Three with milk will keep you going.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\weetbix_co.paa"};
 };
-class Aotearoa_Watties_BakedBeans: BakedBeansCan
+class Keybro_Can_WattiesBakedBeans: BakedBeansCan
 {
 	scope = 2;
 	displayName = "Wattie's Baked Beans";
 	descriptionShort = "Wattie's baked beans in tomato sauce. 420 g.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\watties_beans_co.paa"};
 };
-class Aotearoa_Watties_BakedBeans_Opened: BakedBeansCan_Opened
+class Keybro_Can_WattiesBakedBeans_Opened: BakedBeansCan_Opened
 {
 	scope = 2;
 	displayName = "Wattie's Baked Beans";
 	descriptionShort = "Wattie's baked beans in tomato sauce. 420 g.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\watties_beans_co.paa"};
 };
-class Aotearoa_Watties_Spaghetti: SpaghettiCan
+class Keybro_Can_WattiesSpaghetti: SpaghettiCan
 {
 	scope = 2;
 	displayName = "Wattie's Spaghetti";
 	descriptionShort = "Wattie's spaghetti in tomato sauce. 420 g.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\watties_spaghetti_co.paa"};
 };
-class Aotearoa_Watties_Spaghetti_Opened: SpaghettiCan_Opened
+class Keybro_Can_WattiesSpaghetti_Opened: SpaghettiCan_Opened
 {
 	scope = 2;
 	displayName = "Wattie's Spaghetti";
 	descriptionShort = "Wattie's spaghetti in tomato sauce. 420 g.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\watties_spaghetti_co.paa"};
 };
-class Aotearoa_Watties_Peaches: PeachesCan
+class Keybro_Can_WattiesPeachSlices: PeachesCan
 {
 	scope = 2;
 	displayName = "Wattie's Peach Slices";
 	descriptionShort = "Wattie's Hawke's Bay peach slices in juice. 410 g.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\watties_peaches_co.paa"};
 };
-class Aotearoa_Watties_Peaches_Opened: PeachesCan_Opened
+class Keybro_Can_WattiesPeachSlices_Opened: PeachesCan_Opened
 {
 	scope = 2;
 	displayName = "Wattie's Peach Slices";
 	descriptionShort = "Wattie's Hawke's Bay peach slices in juice. 410 g.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\watties_peaches_co.paa"};
 };
-class Aotearoa_Palm_CornedBeef: PorkCan
+class Keybro_Can_PalmCornedBeef: PorkCan
 {
 	scope = 2;
 	displayName = "Palm Corned Beef";
 	descriptionShort = "Palm corned beef. A Kiwi and Pacific favourite, fried with onion.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\palm_cornedbeef_co.paa"};
 };
-class Aotearoa_Palm_CornedBeef_Opened: PorkCan_Opened
+class Keybro_Can_PalmCornedBeef_Opened: PorkCan_Opened
 {
 	scope = 2;
 	displayName = "Palm Corned Beef";
 	descriptionShort = "Palm corned beef. A Kiwi and Pacific favourite, fried with onion.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\palm_cornedbeef_co.paa"};
 };
-class Aotearoa_Marmite: BrisketSpread
+class Keybro_Spread_Marmite: BrisketSpread
 {
 	scope = 2;
 	displayName = "Marmite";
 	descriptionShort = "Marmite yeast spread. You either love it or you hate it.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\marmite_co.paa"};
 };
-class Aotearoa_Marmite_Opened: BrisketSpread_Opened
+class Keybro_Spread_Marmite_Opened: BrisketSpread_Opened
 {
 	scope = 2;
 	displayName = "Marmite";
 	descriptionShort = "Marmite yeast spread. You either love it or you hate it.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\marmite_co.paa"};
 };
-class Aotearoa_Hellers_Bacon: TacticalBaconCan
+class Keybro_Can_HellersBacon: TacticalBaconCan
 {
 	scope = 2;
 	displayName = "Hellers Bacon";
 	descriptionShort = "Hellers streaky bacon in a tin. Made in Canterbury.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\hellers_bacon_co.paa"};
 };
-class Aotearoa_Hellers_Bacon_Opened: TacticalBaconCan_Opened
+class Keybro_Can_HellersBacon_Opened: TacticalBaconCan_Opened
 {
 	scope = 2;
 	displayName = "Hellers Bacon";
 	descriptionShort = "Hellers streaky bacon in a tin. Made in Canterbury.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\hellers_bacon_co.paa"};
 };
-class Aotearoa_Tux_DogFood: DogFoodCan
+class Keybro_Can_TuxDogFood: DogFoodCan
 {
 	scope = 2;
 	displayName = "Tux Dog Food";
 	descriptionShort = "Tux dog food. Meant for working dogs, but it'll keep you going.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\tux_dogfood_co.paa"};
 };
-class Aotearoa_Tux_DogFood_Opened: DogFoodCan_Opened
+class Keybro_Can_TuxDogFood_Opened: DogFoodCan_Opened
 {
 	scope = 2;
 	displayName = "Tux Dog Food";
 	descriptionShort = "Tux dog food. Meant for working dogs, but it'll keep you going.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\tux_dogfood_co.paa"};
 };
-class Aotearoa_Jellimeat: CatFoodCan
+class Keybro_Can_Jellimeat: CatFoodCan
 {
 	scope = 2;
 	displayName = "Jellimeat";
 	descriptionShort = "Jellimeat cat food. Desperate times.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\jellimeat_co.paa"};
 };
-class Aotearoa_Jellimeat_Opened: CatFoodCan_Opened
+class Keybro_Can_Jellimeat_Opened: CatFoodCan_Opened
 {
 	scope = 2;
 	displayName = "Jellimeat";
 	descriptionShort = "Jellimeat cat food. Desperate times.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\jellimeat_co.paa"};
 };
-class Aotearoa_Sealord_Tuna: TunaCan
+class Keybro_Can_SealordTuna: TunaCan
 {
 	scope = 2;
 	displayName = "Sealord Tuna";
 	descriptionShort = "Sealord tuna chunks in spring water. 185 g.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\sealord_tuna_co.paa"};
 };
-class Aotearoa_Sealord_Tuna_Opened: TunaCan_Opened
+class Keybro_Can_SealordTuna_Opened: TunaCan_Opened
 {
 	scope = 2;
 	displayName = "Sealord Tuna";
 	descriptionShort = "Sealord tuna chunks in spring water. 185 g.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\sealord_tuna_co.paa"};
 };
-class Aotearoa_Pump_Water: WaterBottle
+class Keybro_WaterBottle_Pump: WaterBottle
 {
 	scope = 2;
 	hiddenSelections[] = {"zbytek"};
@@ -336,14 +336,14 @@ class Aotearoa_Pump_Water: WaterBottle
 	descriptionShort = "A Pump water bottle. Refill it at a tap, a well or a stream (boil stream water first).";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\pump_water_co.paa"};
 };
-class Aotearoa_Pams_Sardines: SardinesCan
+class Keybro_Can_PamsSardines: SardinesCan
 {
 	scope = 2;
 	displayName = "Pams Sardines";
 	descriptionShort = "Pams sardines in soybean oil. 106 g.";
 	hiddenSelectionsTextures[] = {"aotearoa_food\data\food\pams_sardines_co.paa"};
 };
-class Aotearoa_Pams_Sardines_Opened: SardinesCan_Opened
+class Keybro_Can_PamsSardines_Opened: SardinesCan_Opened
 {
 	scope = 2;
 	displayName = "Pams Sardines";
