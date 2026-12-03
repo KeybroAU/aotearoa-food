@@ -10,38 +10,40 @@ Use artwork you have the right to use. The images in `labels/` are committed. `t
 
 Tins whose UV layout isn't published (the Whittaker's bars and the honey jar) repeat the label over the whole texture, as the live ones do.
 
-| Item | Key (label file name) | WIP class | Label shape in pixels |
+The vanilla class each product reskins is listed here and in [docs/VANILLA_FOOD.md](../../docs/VANILLA_FOOD.md).
+
+| Item | Key (label file name) | Vanilla class | Label shape in pixels |
 |---|---|---|---|
-| L&P | `lp` | `AotearoaWIP_SodaCan_LP` | 313 x 492 (313:492) |
-| L&P 1.5 L | `lp_bottle` | `AotearoaWIP_LP_Bottle` | 313 x 492 (313:492) |
-| Fresh Up Apple | `freshup` | `AotearoaWIP_SodaCan_FreshUp` | 313 x 492 (313:492) |
-| Foxton Fizz Creaming Soda | `foxton_cream` | `AotearoaWIP_SodaCan_FoxtonCream` | 313 x 492 (313:492) |
-| Foxton Fizz Raspberry | `foxton_rasp` | `AotearoaWIP_SodaCan_FoxtonRaspberry` | 313 x 492 (313:492) |
-| V Energy | `v_energy` | `AotearoaWIP_SodaCan_V` | 313 x 492 (313:492) |
-| Lift Plus | `liftplus` | `AotearoaWIP_SodaCan_LiftPlus` | 313 x 492 (313:492) |
-| Bluebird Ready Salted | `bluebird_salted` | `AotearoaWIP_Chips_BluebirdReadySalted` | 1024 x 1024 (1:1) |
-| Bluebird Salt & Vinegar | `bluebird_vinegar` | `AotearoaWIP_Chips_BluebirdSaltVinegar` | 1024 x 1024 (1:1) |
-| Bluebird Chicken | `bluebird_chicken` | `AotearoaWIP_Chips_BluebirdChicken` | 1024 x 1024 (1:1) |
-| Munchos Tomato | `munchos` | `AotearoaWIP_Chips_MunchosTomato` | 1024 x 1024 (1:1) |
-| Griffin's Toffee Pops | `toffeepops` | `AotearoaWIP_Biscuits_ToffeePops` | 1024 x 1024 (1:1) |
-| Griffin's Shrewsburys | `shrewsburys` | `AotearoaWIP_Biscuits_Shrewsburys` | 1024 x 1024 (1:1) |
-| Griffin's Chocolate Thins | `chocthins` | `AotearoaWIP_Biscuits_ChocolateThins` | 1024 x 1024 (1:1) |
-| Pascall Pineapple Lumps | `pineapplelumps` | `AotearoaWIP_Lollies_PineappleLumps` | 1024 x 1024 (1:1) |
-| Whittaker's Creamy Milk | `whittakers_milk` | `AotearoaWIP_Whittakers_CreamyMilk` | 1024 x 256 (4:1) |
-| Whittaker's Dark Ghana | `whittakers_dark` | `AotearoaWIP_Whittakers_DarkGhana` | 1024 x 256 (4:1) |
-| Whittaker's Peanut Slab | `whittakers_peanut` | `AotearoaWIP_Whittakers_PeanutSlab` | 1024 x 256 (4:1) |
-| Rice Risotto | `risotto` | `AotearoaWIP_RiceRisotto` | 512 x 461 (512:461) |
-| Anchor Milk Powder | `anchor_milk` | `AotearoaWIP_Anchor_MilkPowder` | 1024 x 266 (512:133) |
-| Airborne Mānuka Honey | `airborne_honey` | `AotearoaWIP_Airborne_Honey` | 512 x 256 (2:1) |
-| Sanitarium Weet-Bix | `weetbix` | `AotearoaWIP_WeetBix` | 502 x 707 (502:707) |
-| Wattie's Baked Beans | `watties_beans` | `AotearoaWIP_Watties_BakedBeans` | 369 x 412 (369:412) |
-| Wattie's Spaghetti | `watties_spaghetti` | `AotearoaWIP_Watties_Spaghetti` | 369 x 412 (369:412) |
-| Wattie's Peach Slices | `watties_peaches` | `AotearoaWIP_Watties_Peaches` | 369 x 412 (369:412) |
-| Palm Corned Beef | `palm_cornedbeef` | `AotearoaWIP_Palm_CornedBeef` | 341 x 104 (341:104) |
-| Marmite | `marmite` | `AotearoaWIP_Marmite` | 512 x 512 (1:1) |
-| Hellers Bacon | `hellers_bacon` | `AotearoaWIP_Hellers_Bacon` | 369 x 412 (369:412) |
-| Tux Dog Food | `tux_dogfood` | `AotearoaWIP_Tux_DogFood` | 341 x 104 (341:104) |
-| Jellimeat | `jellimeat` | `AotearoaWIP_Jellimeat` | 341 x 104 (341:104) |
-| Sealord Tuna | `sealord_tuna` | `AotearoaWIP_Sealord_Tuna` | 614 x 420 (307:210) |
-| Pump Water Bottle | `pump_water` | `AotearoaWIP_Pump_Water` | 170 x 123 (170:123) |
-| Pams Sardines | `pams_sardines` | `AotearoaWIP_Pams_Sardines` | 341 x 215 (341:215) |
+| L&P | `lp` | `SodaCan_Cola` | 313 x 492 (313:492) |
+| L&P 1.5 L | `lp_bottle` | `SodaCan_Cola` | 313 x 492 (313:492) |
+| Fresh Up Apple | `freshup` | `SodaCan_Fronta` | 313 x 492 (313:492) |
+| Foxton Fizz Creaming Soda | `foxton_cream` | `SodaCan_Spite` | 313 x 492 (313:492) |
+| Foxton Fizz Raspberry | `foxton_rasp` | `SodaCan_Pipsi` | 313 x 492 (313:492) |
+| V Energy | `v_energy` | `SodaCan_Cola` | 313 x 492 (313:492) |
+| Lift Plus | `liftplus` | `SodaCan_Kvass` | 313 x 492 (313:492) |
+| Bluebird Ready Salted | `bluebird_salted` | `Chips` | 1024 x 1024 (1:1) |
+| Bluebird Salt & Vinegar | `bluebird_vinegar` | `Chips` | 1024 x 1024 (1:1) |
+| Bluebird Chicken | `bluebird_chicken` | `Chips` | 1024 x 1024 (1:1) |
+| Munchos Tomato | `munchos` | `Chips` | 1024 x 1024 (1:1) |
+| Griffin's Toffee Pops | `toffeepops` | `Crackers` | 1024 x 1024 (1:1) |
+| Griffin's Shrewsburys | `shrewsburys` | `Crackers` | 1024 x 1024 (1:1) |
+| Griffin's Chocolate Thins | `chocthins` | `Crackers` | 1024 x 1024 (1:1) |
+| Pascall Pineapple Lumps | `pineapplelumps` | `Crackers` | 1024 x 1024 (1:1) |
+| Whittaker's Creamy Milk | `whittakers_milk` | `Zagorky` | 1024 x 256 (4:1) |
+| Whittaker's Dark Ghana | `whittakers_dark` | `ZagorkyChocolate` | 1024 x 256 (4:1) |
+| Whittaker's Peanut Slab | `whittakers_peanut` | `ZagorkyPeanuts` | 1024 x 256 (4:1) |
+| Rice Risotto | `risotto` | `Rice` | 512 x 461 (512:461) |
+| Anchor Milk Powder | `anchor_milk` | `PowderedMilk` | 1024 x 266 (512:133) |
+| Airborne Mānuka Honey | `airborne_honey` | `Honey` | 512 x 256 (2:1) |
+| Sanitarium Weet-Bix | `weetbix` | `BoxCerealCrunchin` | 502 x 707 (502:707) |
+| Wattie's Baked Beans | `watties_beans` | `BakedBeansCan` | 369 x 412 (369:412) |
+| Wattie's Spaghetti | `watties_spaghetti` | `SpaghettiCan` | 369 x 412 (369:412) |
+| Wattie's Peach Slices | `watties_peaches` | `PeachesCan` | 369 x 412 (369:412) |
+| Palm Corned Beef | `palm_cornedbeef` | `PorkCan` | 341 x 104 (341:104) |
+| Marmite | `marmite` | `BrisketSpread` | 512 x 512 (1:1) |
+| Hellers Bacon | `hellers_bacon` | `TacticalBaconCan` | 369 x 412 (369:412) |
+| Tux Dog Food | `tux_dogfood` | `DogFoodCan` | 341 x 104 (341:104) |
+| Jellimeat | `jellimeat` | `CatFoodCan` | 341 x 104 (341:104) |
+| Sealord Tuna | `sealord_tuna` | `TunaCan` | 614 x 420 (307:210) |
+| Pump Water Bottle | `pump_water` | `WaterBottle` | 170 x 123 (170:123) |
+| Pams Sardines | `pams_sardines` | `SardinesCan` | 341 x 215 (341:215) |
