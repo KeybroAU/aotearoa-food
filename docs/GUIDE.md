@@ -80,4 +80,4 @@ ImageToPAA writes each paa next to its png. The config asks for the `_co` name (
 - [ ] Start DayZ with `-mod=@Aotearoa;@AotearoaFood` (add `@AotearoaNZ` and `@AotearoaMap` if you use them). `@AotearoaFood` after `@Aotearoa`.
 - [ ] The server mission from aotearoa-dayz-map already lists these classes in its economy. A server that still has the vanilla mission will have the items in the mod, and they will not spawn until that economy is installed.
 
-> Check, in game: spawn `Aotearoa_SodaCan_LP` with an admin tool. The can wears the L&P label. Opening a tin (Wattie's, Pams, Sealord) leaves the New Zealand label on the opened tin.
+> Check, in game: spawn `Keybro_SodaCan_LnP` with an admin tool. The can wears the L&P label. Opening a tin (Wattie's, Pams, Sealord) leaves the New Zealand label on the opened tin.

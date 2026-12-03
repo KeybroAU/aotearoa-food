@@ -2,82 +2,82 @@
 // class, so the label stays the same once opened. The other items (and the opened tins) need no
 // script: the engine uses the script class of their nearest vanilla parent.
 
-class Aotearoa_Watties_BakedBeans : BakedBeansCan
+class Keybro_Can_WattiesBakedBeans : BakedBeansCan
 {
 	override void Open()
 	{
-		ReplaceEdibleWithNew("Aotearoa_Watties_BakedBeans_Opened");
+		ReplaceEdibleWithNew("Keybro_Can_WattiesBakedBeans_Opened");
 	}
 }
 
-class Aotearoa_Watties_Spaghetti : SpaghettiCan
+class Keybro_Can_WattiesSpaghetti : SpaghettiCan
 {
 	override void Open()
 	{
-		ReplaceEdibleWithNew("Aotearoa_Watties_Spaghetti_Opened");
+		ReplaceEdibleWithNew("Keybro_Can_WattiesSpaghetti_Opened");
 	}
 }
 
-class Aotearoa_Watties_Peaches : PeachesCan
+class Keybro_Can_WattiesPeachSlices : PeachesCan
 {
 	override void Open()
 	{
-		ReplaceEdibleWithNew("Aotearoa_Watties_Peaches_Opened");
+		ReplaceEdibleWithNew("Keybro_Can_WattiesPeachSlices_Opened");
 	}
 }
 
-class Aotearoa_Palm_CornedBeef : PorkCan
+class Keybro_Can_PalmCornedBeef : PorkCan
 {
 	override void Open()
 	{
-		ReplaceEdibleWithNew("Aotearoa_Palm_CornedBeef_Opened");
+		ReplaceEdibleWithNew("Keybro_Can_PalmCornedBeef_Opened");
 	}
 }
 
-class Aotearoa_Marmite : BrisketSpread
+class Keybro_Spread_Marmite : BrisketSpread
 {
 	override void Open()
 	{
-		ReplaceEdibleWithNew("Aotearoa_Marmite_Opened");
+		ReplaceEdibleWithNew("Keybro_Spread_Marmite_Opened");
 	}
 }
 
-class Aotearoa_Hellers_Bacon : TacticalBaconCan
+class Keybro_Can_HellersBacon : TacticalBaconCan
 {
 	override void Open()
 	{
-		ReplaceEdibleWithNew("Aotearoa_Hellers_Bacon_Opened");
+		ReplaceEdibleWithNew("Keybro_Can_HellersBacon_Opened");
 	}
 }
 
-class Aotearoa_Tux_DogFood : DogFoodCan
+class Keybro_Can_TuxDogFood : DogFoodCan
 {
 	override void Open()
 	{
-		ReplaceEdibleWithNew("Aotearoa_Tux_DogFood_Opened");
+		ReplaceEdibleWithNew("Keybro_Can_TuxDogFood_Opened");
 	}
 }
 
-class Aotearoa_Jellimeat : CatFoodCan
+class Keybro_Can_Jellimeat : CatFoodCan
 {
 	override void Open()
 	{
-		ReplaceEdibleWithNew("Aotearoa_Jellimeat_Opened");
+		ReplaceEdibleWithNew("Keybro_Can_Jellimeat_Opened");
 	}
 }
 
-class Aotearoa_Sealord_Tuna : TunaCan
+class Keybro_Can_SealordTuna : TunaCan
 {
 	override void Open()
 	{
-		ReplaceEdibleWithNew("Aotearoa_Sealord_Tuna_Opened");
+		ReplaceEdibleWithNew("Keybro_Can_SealordTuna_Opened");
 	}
 }
 
-class Aotearoa_Pams_Sardines : SardinesCan
+class Keybro_Can_PamsSardines : SardinesCan
 {
 	override void Open()
 	{
-		ReplaceEdibleWithNew("Aotearoa_Pams_Sardines_Opened");
+		ReplaceEdibleWithNew("Keybro_Can_PamsSardines_Opened");
 	}
 }
