@@ -1,15 +1,26 @@
 # KeybrosKiwiKai
 
-Lift Plus, the three Bluebird chip bags, Munchos and Shrewsburys. The `.paa` files are in `data\`. The `.png` files next to `config.cpp` are the source pictures and are not packed.
+The `.paa` files are in `data\`. The `.png` files next to `config.cpp` are the source pictures and are not packed. Ready Salted and Munchos use a double underscore. Whiskers uses a capital `CO`.
 
 | File in `data\` | Class | Vanilla item |
 |---|---|---|
 | `sodacan_liftplus_co.paa` | `Keybro_SodaCan_LiftPlus` | `SodaCan_Kvass` |
-| `chips_bluebird_salted_co.paa` | `Keybro_Chips_BluebirdReadySalted` | `Chips` |
+| `SodaCan_LNP_co.paa` | `Keybro_SodaCan_LnP` | `SodaCan_Cola` |
+| `SodaCan_freshup_apple_co.paa` | `Keybro_SodaCan_FreshUpApple` | `SodaCan_Fronta` |
+| `SodaCan_rasputin_kvass_foxtoncs_co.paa` | `Keybro_SodaCan_FoxtonCreamingSoda` | `SodaCan_Kvass` |
+| `chips__bluebird_salted_co.paa` | `Keybro_Chips_BluebirdReadySalted` | `Chips` |
 | `chips_bluebird_vinegar_co.paa` | `Keybro_Chips_BluebirdSaltVinegar` | `Chips` |
 | `chips_bluebird_chicken_co.paa` | `Keybro_Chips_BluebirdChicken` | `Chips` |
-| `chips_munchos_tomato_co.paa` | `Keybro_Chips_MunchosTomato` | `Chips` |
+| `chips_munchos__tomato_co.paa` | `Keybro_Chips_MunchosTomato` | `Chips` |
 | `crackers_shrewsbury_co.paa` | `Keybro_Crackers_Shrewsbury` | `Crackers` |
+| `salted_crackers_thins_co.paa` | `Keybro_Crackers_SaltedThins` | `Crackers` |
+| `rice_risotto_co.paa` | `Keybro_Rice_Risotto` | `Rice` |
+| `powdered_milk_anchor_co.paa` | `Keybro_PowderedMilk_Anchor` | `PowderedMilk` |
+| `honey_manuka_co.paa` | `Keybro_Honey_Manuka` | `Honey` |
+| `FoodCan_250g_whiskers_cat_CO.paa` | `Keybro_Can_Whiskers` | `CatFoodCan` |
+| `tactical_bacon_hellers_co.paa` | `Keybro_Can_HellersBacon` | `TacticalBaconCan` |
+| `tuna_sealord_co.paa` | `Keybro_Can_SealordTuna` | `TunaCan` |
+| `sardines_pams_co.paa` | `Keybro_Can_PamsSardines` | `SardinesCan` |
 
 ## Pack
 
