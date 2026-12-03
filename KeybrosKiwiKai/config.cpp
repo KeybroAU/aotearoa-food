@@ -1,5 +1,5 @@
-// KeybrosKiwiKai. Textures sit next to this file, so the path is KeybrosKiwiKai\<file>.paa.
-// Lift Plus, the Bluebird chip bags and Shrewsburys. Each keeps the selection it inherits.
+// KeybrosKiwiKai. The .paa files live in data\. The .png files beside this config are not packed.
+// Soda cans, chip bags and the cracker pack use the vanilla selection camoGround.
 
 class CfgPatches
 {
@@ -11,6 +11,7 @@ class CfgPatches
 			"Keybro_Chips_BluebirdReadySalted",
 			"Keybro_Chips_BluebirdSaltVinegar",
 			"Keybro_Chips_BluebirdChicken",
+			"Keybro_Chips_MunchosTomato",
 			"Keybro_Crackers_Shrewsbury"
 		};
 		weapons[] = {};
@@ -30,34 +31,47 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Lift Plus";
 		descriptionShort = "Sharp citrus energy drink.";
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\sodacan_liftplus_co.paa"};
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\sodacan_liftplus_co.paa"};
 	};
 	class Keybro_Chips_BluebirdReadySalted: Chips
 	{
 		scope = 2;
 		displayName = "Bluebird Ready Salted Chips";
 		descriptionShort = "Original Kiwi ready salted potato chips.";
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\chips_bluebird_salted_co.paa"};
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_salted_co.paa"};
 	};
 	class Keybro_Chips_BluebirdSaltVinegar: Chips
 	{
 		scope = 2;
 		displayName = "Bluebird Salt & Vinegar Chips";
 		descriptionShort = "Tangy salt and vinegar potato chips.";
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\salted_chips_vinegar_co.paa"};
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_vinegar_co.paa"};
 	};
 	class Keybro_Chips_BluebirdChicken: Chips
 	{
 		scope = 2;
 		displayName = "Bluebird Chicken Chips";
 		descriptionShort = "Roast chicken flavoured potato chips.";
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\chips_bluebird_chicken_co.paa"};
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_chicken_co.paa"};
+	};
+	class Keybro_Chips_MunchosTomato: Chips
+	{
+		scope = 2;
+		displayName = "Munchos Tomato";
+		descriptionShort = "Munchos tomato flavoured potato crisps.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_munchos_tomato_co.paa"};
 	};
 	class Keybro_Crackers_Shrewsbury: Crackers
 	{
 		scope = 2;
 		displayName = "Shrewsbury Crackers";
 		descriptionShort = "A packet of Shrewsbury biscuits.";
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\crackers_shrewsbury_co.paa"};
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_shrewsbury_co.paa"};
 	};
 };
