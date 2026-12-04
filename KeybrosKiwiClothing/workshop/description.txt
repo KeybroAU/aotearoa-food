@@ -1,0 +1,39 @@
+[h1]Keybros Kiwi Clothing[/h1]
+New Zealand clothes for DayZ. Tees, a hoodie and a beanie on the vanilla clothing, so they wear the same way and fit a normal server.
+
+Designed by Keybro. [url=https://keybrogaming.com]Keybrogaming.com[/url]
+
+[h1]In the mod[/h1]
+[b]Tops[/b]
+[*] KeybroGaming.com Shirt
+[*] All Blacks Tee
+[*] Christchurch Tee
+[*] HF Tee
+[*] Kiwi Tee
+[*] Fonterra Hoodie
+
+[b]Head[/b]
+[*] Fonterra Beanie
+
+[h1]Install[/h1]
+Subscribe, then enable [b]Keybros Kiwi Clothing[/b] in the DayZ launcher. No other mod is required.
+
+[h1]Server[/h1]
+Load the mod on the server as well as the client. The classes do not replace the vanilla clothes, so add them to the economy if you want them to spawn.
+
+[h1]Class names[/h1]
+[code]
+Tshirt_keybrogaming
+Tshirt_AB
+Tshirt_Christchurch
+Tshirt_HF
+Tshirt_kiwi
+Hoodie_fonterra
+BeanieHat_fonterra
+[/code]
+
+[h1]Notes[/h1]
+The clothes use the vanilla shirt, hoodie and beanie models. The KeybroGaming.com shirt has larger pockets than a vanilla tee. The other clothes keep the vanilla stats. This mod does not include the Aotearoa terrain.
+
+[h1]Permissions[/h1]
+This mod may not be repacked or used without permission.
