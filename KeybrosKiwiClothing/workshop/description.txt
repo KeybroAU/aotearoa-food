@@ -33,7 +33,7 @@ BeanieHat_fonterra
 [/code]
 
 [h1]Notes[/h1]
-The clothes use the vanilla shirt, hoodie and beanie models. The KeybroGaming.com shirt has larger pockets than a vanilla tee. The other clothes keep the vanilla stats. This mod does not include the Aotearoa terrain.
+The clothes use the vanilla shirt, hoodie and beanie models. The shirts and the hoodie have large pockets, and every piece including the beanie is warm. This mod does not include the Aotearoa terrain.
 
 [h1]Permissions[/h1]
 This mod may not be repacked or used without permission.

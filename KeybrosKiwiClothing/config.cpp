@@ -51,6 +51,8 @@ class CfgVehicles
 		scope = 2;
 		displayName = "All Blacks Tee";
 		descriptionShort = "Black supporters' tee.";
+		itemsCargoSize[] = {8, 10};
+		heatIsolation = 0.7;
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\tshirt_AB_co.paa",
@@ -63,6 +65,8 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Christchurch Tee";
 		descriptionShort = "A Christchurch tee.";
+		itemsCargoSize[] = {8, 10};
+		heatIsolation = 0.7;
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\tshirt_chch_co.paa",
@@ -75,6 +79,8 @@ class CfgVehicles
 		scope = 2;
 		displayName = "HF Tee";
 		descriptionShort = "A printed tee.";
+		itemsCargoSize[] = {8, 10};
+		heatIsolation = 0.7;
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\tshirt_HF.paa",
@@ -87,6 +93,8 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Kiwi Tee";
 		descriptionShort = "A kiwi print tee.";
+		itemsCargoSize[] = {8, 10};
+		heatIsolation = 0.7;
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\tshirt_kiwi.paa",
@@ -99,6 +107,8 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Fonterra Hoodie";
 		descriptionShort = "A black Fonterra hoodie. Dairy for life.";
+		itemsCargoSize[] = {8, 10};
+		heatIsolation = 0.7;
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\hoodie_fonterra.paa",
@@ -111,6 +121,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Fonterra Beanie";
 		descriptionShort = "A black Fonterra beanie. Dairy for life.";
+		heatIsolation = 0.7;
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiClothing\data\BeanieHat_fonterra.paa",
